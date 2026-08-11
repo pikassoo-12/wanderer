@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Профиль — Wanderer</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="profile.css">
+</head>
+
+<body>
+
+    <!-- БОКОВОЕ МЕНЮ -->
+
+    <aside class="sidebar">
+
+        <a href="universes.html" class="side-link">
+            <span class="side-icon">✦</span>
+            <span>Посмотреть<br>Вселенные</span>
+        </a>
+
+        <a href="roleplay.html" class="side-link">
+            <span class="side-icon">◇</span>
+            <span>RPG игры</span>
+        </a>
+
+        <a href="popular.html" class="side-link">
+            <span class="side-icon">♧</span>
+            <span>Популярные<br>Путники</span>
+        </a>
+
+        <a href="myworld.html" class="side-link active">
+            <span class="side-icon">♢</span>
+            <span>Мой Мир</span>
+        </a>
+
+        <a href="news.html" class="side-link">
+            <span class="side-icon">▣</span>
+            <span>Новости<br>Элисара</span>
+        </a>
+
+        <a href="settings.html" class="side-link">
+            <span class="side-icon">⚙</span>
+            <span>Настройки</span>
+        </a>
+
+    </aside>
+
+
+    <!-- ВЕРХ -->
+
+    <header class="top">
+
+        <a href="myworld.html" class="back">
+            ← Назад
+        </a>
+
+        <div class="logo">
+            WANDERER
+        </div>
+
+        <div class="top-actions">
+
+            <button class="top-button">
+                ♧
+            </button>
+
+            <button class="top-button">
+                ✉
+            </button>
+
+            <a href="profile.html"
+               class="top-profile">
+
+                <img id="topProfileAvatar" src="" alt="">
+
+                <span id="topProfilePlaceholder">
+                    ♙
+                </span>
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ПРОФИЛЬ -->
+
+    <main>
+
+        <section class="profile-header">
+
+            <div class="profile-avatar-large">
+
+                <img id="profileAvatar" src="" alt="">
+
+                <span id="profileAvatarPlaceholder">
+                    ♙
+                </span>
+
+            </div>
+
+
+            <div class="profile-main-info">
+
+                <div class="profile-name-line">
+
+                    <h1 id="profileName">
+                        Имя Путника
+                    </h1>
+
+                    <span class="name-star">
+                        ✦
+                    </span>
+
+                </div>
+
+
+                <span class="profile-status"
+                      id="profileStatus">
+
+                    Новичок
+
+                </span>
+
+
+                <p class="profile-quote"
+                   id="profileQuote">
+
+                    Каждый Путник начинает свой путь...
+
+                </p>
+
+
+                <p class="profile-world"
+                   id="profileWorld">
+
+                    Мир не выбран
+
+                </p>
+
+
+                <div class="profile-buttons">
+
+                    <a href="createprofile.html"
+                       class="profile-button primary">
+
+                        ✧ Редактировать страницу
+
+                    </a>
+
+                    <button class="profile-button">
+                        ♧ Добавить историю
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-side-info">
+
+                <div>
+                    <span>Статус</span>
+                    <strong id="sideStatus">
+                        Новичок
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Любимый мир</span>
+                    <strong id="sideWorld">
+                        Не выбран
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Историй</span>
+                    <strong>0</strong>
+                </div>
+
+                <div>
+                    <span>Друзей</span>
+                    <strong>0</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ВКЛАДКИ -->
+
+        <nav class="profile-tabs">
+
+            <button class="profile-tab active"
+                    data-tab="about">
+
+                Обо мне
+
+            </button>
+
+            <button class="profile-tab"
+                    data-tab="achievements">
+
+                Достижения
+
+            </button>
+
+            <button class="profile-tab"
+                    data-tab="stories">
+
+                Истории
+
+            </button>
+
+            <button class="profile-tab"
+                    data-tab="friends">
+
+                Друзья
+
+            </button>
+
+            <button class="profile-tab"
+                    data-tab="world">
+
+                Мой мир
+
+            </button>
+
+            <button class="profile-tab"
+                    data-tab="rpg">
+
+                RPG игры
+
+            </button>
+
+        </nav>
+
+
+        <!-- СОДЕРЖИМОЕ -->
+
+        <section class="profile-content">
+
+
+            <!-- ОБО МНЕ -->
+
+            <div class="tab-content active"
+                 data-content="about">
+
+                <div class="profile-card">
+
+                    <h2>
+                        О себе
+                    </h2>
+
+                    <p id="profileAbout">
+                        Путник ещё ничего о себе не рассказал.
+                    </p>
+
+                </div>
+
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ✦
+                    </span>
+
+                    <h2>
+                        Здесь пока пусто
+                    </h2>
+
+                    <p>
+                        Когда появятся достижения,
+                        они будут отображаться здесь.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ДОСТИЖЕНИЯ -->
+
+            <div class="tab-content"
+                 data-content="achievements">
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ☆
+                    </span>
+
+                    <h2>
+                        Достижений пока нет
+                    </h2>
+
+                    <p>
+                        Исследуй миры и создавай истории,
+                        чтобы открыть первые достижения.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ИСТОРИИ -->
+
+            <div class="tab-content"
+                 data-content="stories">
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ♧
+                    </span>
+
+                    <h2>
+                        Историй пока нет
+                    </h2>
+
+                    <p>
+                        Здесь появятся опубликованные истории Путника.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ДРУЗЬЯ -->
+
+            <div class="tab-content"
+                 data-content="friends">
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ♙
+                    </span>
+
+                    <h2>
+                        Здесь пока никого нет
+                    </h2>
+
+                    <p>
+                        Другие Путники появятся здесь позже.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- МОЙ МИР -->
+
+            <div class="tab-content"
+                 data-content="world">
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ◇
+                    </span>
+
+                    <h2>
+                        Мир ещё не создан
+                    </h2>
+
+                    <p>
+                        Создай собственную вселенную,
+                        и она появится здесь.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RPG -->
+
+            <div class="tab-content"
+                 data-content="rpg">
+
+                <div class="profile-card empty-card">
+
+                    <span class="empty-icon">
+                        ✧
+                    </span>
+
+                    <h2>
+                        RPG игр пока нет
+                    </h2>
+
+                    <p>
+                        Созданные или сохранённые RPG игры
+                        будут отображаться здесь.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="profile.js"></script>
+
+</body>
+
+</html>

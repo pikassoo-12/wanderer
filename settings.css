@@ -1,0 +1,941 @@
+/* =========================
+   ОСНОВА
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background: #050313;
+
+    color: #eee3ff;
+
+    font-family: 'Cinzel', serif;
+}
+
+
+/* =========================
+   ФОН
+========================= */
+
+body::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    z-index: -3;
+
+    background-image: url("images/mir.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    transform: scale(1.04);
+}
+
+body::after {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    z-index: -2;
+
+    background:
+        radial-gradient(
+            circle at 72% 42%,
+            rgba(105, 45, 170, .14),
+            transparent 50%
+        ),
+        linear-gradient(
+            90deg,
+            rgba(3, 2, 15, .95),
+            rgba(7, 3, 25, .82),
+            rgba(8, 3, 25, .68)
+        );
+}
+
+
+/* =========================
+   БОКОВОЕ МЕНЮ
+========================= */
+
+.sidebar {
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 190px;
+
+    padding: 110px 12px 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(7, 3, 25, .94),
+            rgba(12, 5, 35, .88)
+        );
+
+    border-right:
+        1px solid rgba(190, 140, 255, .18);
+
+    box-shadow:
+        5px 0 30px rgba(70, 25, 120, .2);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 100;
+}
+
+.side-link {
+    min-height: 62px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px;
+
+    color:
+        rgba(235, 220, 255, .65);
+
+    text-decoration: none;
+
+    font-size: 12px;
+    line-height: 1.35;
+
+    border:
+        1px solid transparent;
+
+    border-radius: 7px;
+
+    transition: .3s ease;
+}
+
+.side-icon {
+    width: 28px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #cda7ff;
+
+    font-size: 21px;
+
+    text-shadow:
+        0 0 10px
+        rgba(190, 120, 255, .7);
+}
+
+.side-link:hover {
+    color: white;
+
+    background:
+        rgba(120, 55, 190, .12);
+
+    border-color:
+        rgba(190, 140, 255, .18);
+}
+
+.side-link.active {
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(130, 60, 210, .28),
+            rgba(80, 35, 140, .08)
+        );
+
+    border-color:
+        rgba(190, 120, 255, .32);
+
+    box-shadow:
+        inset 3px 0 0 #b56cff,
+        0 0 20px rgba(130, 60, 210, .12);
+}
+
+.side-link.active .side-icon {
+    color: #e5c8ff;
+
+    text-shadow:
+        0 0 8px #c77dff,
+        0 0 18px #9d4edd;
+}
+
+
+/* =========================
+   ВЕРХНЯЯ ПАНЕЛЬ
+========================= */
+
+.top {
+    position: relative;
+
+    width: calc(100% - 190px);
+
+    height: 90px;
+
+    margin-left: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-bottom:
+        1px solid rgba(190, 140, 255, .08);
+}
+
+.logo {
+    font-size: 32px;
+
+    letter-spacing: 5px;
+
+    color: #eadcff;
+
+    text-shadow:
+        0 0 15px #d8b4fe,
+        0 0 35px #7b2cbf;
+}
+
+.back {
+    position: absolute;
+
+    left: 25px;
+
+    color:
+        rgba(235, 220, 255, .72);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: .3s;
+}
+
+.back:hover {
+    color: white;
+
+    text-shadow:
+        0 0 12px #c77dff;
+}
+
+.top-actions {
+    position: absolute;
+
+    right: 28px;
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.top-button {
+    width: 43px;
+    height: 43px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid rgba(200, 150, 255, .25);
+
+    background:
+        rgba(20, 8, 40, .45);
+
+    color: #e5d0ff;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.top-button:hover {
+    border-color:
+        rgba(220, 180, 255, .55);
+
+    background:
+        rgba(100, 45, 170, .22);
+
+    box-shadow:
+        0 0 16px rgba(160, 90, 230, .22);
+}
+
+
+/* =========================
+   ОСНОВНАЯ ОБЛАСТЬ
+========================= */
+
+main {
+    width: calc(100% - 190px);
+
+    min-height:
+        calc(100vh - 90px);
+
+    margin-left: 190px;
+
+    padding: 34px 40px 55px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+/* =========================
+   ЗАГОЛОВОК
+========================= */
+
+.page-heading {
+    width: 100%;
+
+    max-width: 1080px;
+
+    margin-bottom: 22px;
+}
+
+.page-heading h1 {
+    font-size: 38px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    color: #eadcff;
+
+    text-shadow:
+        0 0 15px #d8b4fe,
+        0 0 35px #7b2cbf;
+}
+
+.page-heading p {
+    margin-top: 8px;
+
+    color:
+        rgba(235, 220, 255, .54);
+
+    font-family: serif;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   СЕТКА НАСТРОЕК
+========================= */
+
+.settings-grid {
+    width: 100%;
+
+    max-width: 1080px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 14px;
+}
+
+
+/* =========================
+   КАРТОЧКА
+========================= */
+
+.settings-card {
+    min-height: 285px;
+
+    padding: 20px;
+
+    border:
+        1px solid rgba(190, 140, 255, .16);
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(10, 5, 32, .74),
+            rgba(8, 4, 27, .64)
+        );
+
+    box-shadow:
+        inset 0 0 35px rgba(90, 35, 150, .06),
+        0 0 20px rgba(70, 25, 120, .08);
+
+    backdrop-filter: blur(8px);
+}
+
+.settings-card h2 {
+    margin-bottom: 22px;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    color: #eadcff;
+}
+
+
+/* =========================
+   ПУСТОЙ ПРОФИЛЬ
+========================= */
+
+.empty-profile {
+    height: 210px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.profile-symbol {
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border:
+        1px solid rgba(195, 145, 255, .26);
+
+    border-radius: 50%;
+
+    color: #d1a7ff;
+
+    font-size: 28px;
+
+    box-shadow:
+        inset 0 0 20px rgba(130, 60, 200, .1),
+        0 0 18px rgba(130, 60, 200, .12);
+}
+
+.empty-profile h3 {
+    margin-bottom: 8px;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.empty-profile p {
+    max-width: 310px;
+
+    color:
+        rgba(235, 220, 255, .46);
+
+    font-family: serif;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+.disabled-button {
+    margin-top: 18px;
+
+    padding: 9px 18px;
+
+    border:
+        1px solid rgba(180, 140, 220, .16);
+
+    border-radius: 5px;
+
+    background:
+        rgba(40, 20, 65, .18);
+
+    color:
+        rgba(235, 220, 255, .32);
+
+    font-family: 'Cinzel', serif;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   СТРОКА НАСТРОЙКИ
+========================= */
+
+.setting-row {
+    min-height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    border-bottom:
+        1px solid rgba(190, 140, 255, .06);
+
+    color:
+        rgba(235, 220, 255, .62);
+
+    font-family: serif;
+
+    font-size: 13px;
+}
+
+.setting-row:last-of-type {
+    border-bottom: none;
+}
+
+
+/* =========================
+   SELECT
+========================= */
+
+.setting-row select {
+    min-width: 155px;
+
+    padding: 7px 10px;
+
+    border:
+        1px solid rgba(180, 130, 240, .14);
+
+    border-radius: 5px;
+
+    background:
+        rgba(25, 12, 50, .6);
+
+    color:
+        rgba(235, 220, 255, .72);
+
+    outline: none;
+
+    font-family: serif;
+}
+
+
+/* =========================
+   ПЕРЕКЛЮЧАТЕЛИ
+========================= */
+
+.switch {
+    position: relative;
+
+    width: 38px;
+    height: 20px;
+
+    display: inline-block;
+
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+
+    inset: 0;
+
+    border:
+        1px solid rgba(180, 140, 220, .25);
+
+    border-radius: 30px;
+
+    background:
+        rgba(35, 20, 55, .8);
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 14px;
+    height: 14px;
+
+    left: 2px;
+    top: 2px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(225, 215, 240, .72);
+
+    transition: .3s;
+
+    box-shadow:
+        0 0 5px rgba(255, 255, 255, .2);
+}
+
+.switch input:checked + .slider {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(110, 40, 180, .7),
+            rgba(170, 80, 230, .75)
+        );
+
+    box-shadow:
+        0 0 10px rgba(170, 90, 240, .2);
+}
+
+.switch input:checked + .slider::before {
+    transform:
+        translateX(18px);
+
+    background: #f0ddff;
+
+    box-shadow:
+        0 0 8px #c77dff;
+}
+
+.switch input:disabled + .slider {
+    opacity: .35;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   КНОПКИ
+========================= */
+
+.save-button {
+    width: 100%;
+
+    margin-top: 18px;
+
+    padding: 9px 15px;
+
+    border:
+        1px solid rgba(190, 130, 245, .18);
+
+    border-radius: 5px;
+
+    background:
+        rgba(75, 30, 125, .16);
+
+    color:
+        rgba(235, 220, 255, .72);
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.save-button:hover:not(:disabled) {
+    border-color:
+        rgba(210, 165, 255, .4);
+
+    background:
+        rgba(110, 45, 175, .26);
+
+    box-shadow:
+        0 0 14px rgba(150, 80, 220, .15);
+}
+
+.save-button:disabled {
+    opacity: .32;
+
+    cursor: not-allowed;
+}
+
+.small-button {
+    padding: 7px 13px;
+
+    border:
+        1px solid rgba(185, 140, 230, .14);
+
+    border-radius: 4px;
+
+    background:
+        rgba(45, 20, 75, .22);
+
+    color:
+        rgba(235, 220, 255, .5);
+
+    font-family: serif;
+
+    cursor: pointer;
+}
+
+.small-button:disabled {
+    opacity: .4;
+
+    cursor: not-allowed;
+}
+
+.small-button.danger {
+    color:
+        rgba(255, 170, 190, .5);
+}
+
+
+/* =========================
+   О САЙТЕ
+========================= */
+
+.about-card {
+    width: 100%;
+
+    max-width: 1080px;
+
+    margin-top: 14px;
+
+    padding: 18px 22px;
+
+    position: relative;
+
+    border:
+        1px solid rgba(190, 140, 255, .14);
+
+    border-radius: 8px;
+
+    background:
+        rgba(8, 4, 27, .62);
+
+    box-shadow:
+        inset 0 0 30px rgba(90, 35, 150, .04);
+}
+
+.about-card h2 {
+    margin-bottom: 12px;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.about-card p {
+    margin-bottom: 8px;
+
+    color:
+        rgba(235, 220, 255, .5);
+
+    font-family: serif;
+
+    font-size: 12px;
+}
+
+.about-links {
+    position: absolute;
+
+    right: 20px;
+    bottom: 19px;
+
+    display: flex;
+
+    gap: 22px;
+}
+
+.about-links a {
+    color:
+        rgba(210, 160, 255, .62);
+
+    text-decoration: none;
+
+    font-family: serif;
+
+    font-size: 12px;
+
+    transition: .3s;
+}
+
+.about-links a:hover {
+    color: #eadcff;
+
+    text-shadow:
+        0 0 8px #c77dff;
+}
+
+
+/* =========================
+   АДАПТАЦИЯ
+========================= */
+
+@media (max-width: 950px) {
+
+    .settings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-links {
+        position: static;
+
+        margin-top: 12px;
+
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 120px;
+    }
+
+    .top,
+    main {
+        width: calc(100% - 120px);
+
+        margin-left: 120px;
+    }
+
+    .side-icon {
+        display: none;
+    }
+
+    .side-link {
+        justify-content: center;
+
+        text-align: center;
+
+        font-size: 10px;
+    }
+
+    main {
+        padding: 28px 18px 45px;
+    }
+
+    .setting-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 10px 0;
+    }
+
+    .setting-row select {
+        width: 100%;
+    }
+}
+
+/* =========================
+   СОХРАНЕНО
+========================= */
+
+.save-button.saved {
+
+    color: #e9d5ff;
+
+    border-color:
+        rgba(205, 160, 255, .55);
+
+    background:
+        rgba(115, 50, 180, .32);
+
+    box-shadow:
+        0 0 18px
+        rgba(170, 90, 240, .22);
+
+}
+
+.global-profile {
+
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(200,150,255,.28);
+
+    background:
+        rgba(20,8,40,.48);
+
+    color: #e5d0ff;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 0 12px
+        rgba(130,60,200,.08);
+
+    transition: .3s ease;
+}
+
+
+.global-profile:hover {
+
+    border-color:
+        rgba(220,180,255,.65);
+
+    box-shadow:
+        0 0 12px
+        rgba(200,150,255,.25),
+
+        0 0 25px
+        rgba(130,60,200,.18);
+
+}
+
+
+.global-profile img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: none;
+
+}
+
+
+#globalProfilePlaceholder {
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+
+    color:
+        rgba(225,205,255,.72);
+
+}

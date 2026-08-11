@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Вселенные — Wanderer</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="universes.css">
+
+</head>
+
+<body>
+    <aside class="sidebar">
+
+    <a href="universes.html" class="side-link active">
+        <span class="side-icon">✦</span>
+        <span>Посмотреть<br>Вселенные</span>
+    </a>
+
+    <a href="roleplay.html" class="side-link">
+        <span class="side-icon">◇</span>
+        <span>RPG игры</span>
+    </a>
+
+    <a href="popular.html" class="side-link">
+        <span class="side-icon">♧</span>
+        <span>Популярные<br>Путники</span>
+    </a>
+
+    <a href="myworld.html" class="side-link">
+        <span class="side-icon">♢</span>
+        <span>Мой Мир</span>
+    </a>
+
+    <a href="news.html" class="side-link">
+        <span class="side-icon">▣</span>
+        <span>Новости<br>Элисара</span>
+    </a>
+
+    <a href="settings.html" class="side-link">
+        <span class="side-icon">⚙</span>
+        <span>Настройки</span>
+    </a>
+
+</aside>
+
+    <!-- ФОН -->
+
+    <div class="background"></div>
+
+    <div class="overlay"></div>
+
+
+    <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
+
+    <header class="top">
+
+        <a href="menu.html" class="back">
+            ←&nbsp; Назад
+        </a>
+
+        <div class="logo">
+            WANDERER
+        </div>
+
+       <div class="top-right">
+
+    <button class="menu-icon">
+        ☰
+    </button>
+
+    <a
+        href="createprofile.html"
+        class="global-profile"
+        id="globalProfileButton">
+
+        <img
+            id="globalProfileAvatar"
+            src=""
+            alt="Аватар">
+
+        <span id="globalProfilePlaceholder">
+            ♙
+        </span>
+
+    </a>
+
+</div>
+
+    </header>
+
+
+    <!-- ЗАГОЛОВОК -->
+
+    <main>
+
+        <h1>Посмотреть Вселенные</h1>
+
+        <div class="title-line"></div>
+
+        <p class="description">
+
+            Каждая вселенная — это отдельная история, мир и судьба.<br>
+
+            Выбери ту, что откликается твоей душе.
+
+        </p>
+
+
+        <!-- ФИЛЬТРЫ -->
+
+        <nav class="filters">
+
+    <button class="filter active" data-filter="all">
+        Все вселенные
+    </button>
+
+    <button class="filter" data-filter="open">
+        Открытые
+    </button>
+
+    <button class="filter" data-filter="developing">
+        В разработке
+    </button>
+
+    <button class="filter" data-filter="hidden">
+        Скрытые
+    </button>
+
+</nav>
+
+
+        <!-- ВСЕЛЕННЫЕ -->
+
+        <section class="universes">
+
+
+            <!-- ЭЛИСАР -->
+
+            <article class="universe-card" data-status="developing">
+
+                <div class="card-image elisar">
+
+                    <span class="status developing">
+                        ● В разработке
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h2>Элисар</h2>
+
+                    <p>
+                        Мир парящих островов,
+                        древних рас и
+                        незапятнанной магии.
+                    </p>
+
+                    <a href="#" class="locked">
+                        Недоступно 🔒
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ГЛУБИННЫЕ ЗЕМЛИ -->
+
+            <article class="universe-card" data-status="developing">
+                <div class="card-image deep">
+
+                    <span class="status developing">
+                        ● В разработке
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h2>Глубинные Земли</h2>
+
+                    <p>
+                        Подземное царство дворфов,
+                        шахт и забытых тайн.
+                    </p>
+
+                    <a href="#" class="locked">
+                        Недоступно 🔒
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- НОКТАРИЯ -->
+
+            <article class="universe-card" data-status="developing">
+
+                <div class="card-image noktaria">
+
+                    <span class="status developing">
+                        ● В разработке
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h2>Ноктария</h2>
+
+                    <p>
+                        Тёмная империя,
+                        скрытая во тьме вечной ночи.
+                    </p>
+
+                    <span class="locked">
+                        Недоступно 🔒
+                    </span>
+
+                </div>
+
+            </article>
+
+
+            <!-- ЭТЕРИН -->
+
+            <article class="universe-card" data-status="hidden">
+
+                <div class="card-image eterin">
+
+                    <span class="status hidden">
+                        ♧ Скрыта
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h2>Этерин</h2>
+
+                    <p>
+                        Древний лес, хранящий баланс
+                        между мирами.
+                    </p>
+
+                    <span class="locked">
+                        Недоступно 🔒
+                    </span>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- НИЖНИЙ БЛОК -->
+
+        <section class="info-panel">
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    ✧
+                </div>
+
+                <div>
+
+                    <h3>
+                        Что такое вселенные?
+                    </h3>
+
+                    <p>
+                        Вселенные — это отдельные миры
+                        со своей историей, законами и
+                        народами.
+                    </p>
+
+                    <p>
+                        Ты можешь исследовать их,
+                        участвовать в событиях и создавать
+                        своё наследие в каждом из них.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-item create">
+
+                <div class="info-icon">
+                    ✦
+                </div>
+
+                <div>
+
+                    <h3>
+                        Создай свою вселенную
+                    </h3>
+
+                    <p>
+                        У тебя есть сила создавать новые миры.
+                    </p>
+
+                    <a href="myworld.html">
+                        Перейти в Мой Мир →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+<script>
+
+    const filters = document.querySelectorAll('.filter');
+    const cards = document.querySelectorAll('.universe-card');
+
+
+    filters.forEach(filter => {
+
+        filter.addEventListener('click', () => {
+
+            // Убираем активность со всех кнопок
+            filters.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Делаем нажатую кнопку активной
+            filter.classList.add('active');
+
+
+            // Получаем выбранный фильтр
+            const selectedFilter = filter.dataset.filter;
+
+
+            // Проверяем каждую карточку
+            cards.forEach(card => {
+
+                const status = card.dataset.status;
+
+
+                if (
+                    selectedFilter === 'all' ||
+                    selectedFilter === status
+                ) {
+
+                    card.style.display = '';
+
+                } else {
+
+                    card.style.display = 'none';
+
+                }
+
+            });
+
+        });
+
+    });
+
+</script>
+<script src="profile.js"></script>
+<script src="global-profile.js"></script>
+</body>
+</html>
+</body>
+</html>
+

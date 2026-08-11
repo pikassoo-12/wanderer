@@ -1,0 +1,639 @@
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    min-height:100vh;
+
+    overflow:hidden;
+
+    background:#050313;
+
+    color:white;
+
+    font-family:'Cinzel', serif;
+
+}
+
+
+/* =========================
+   ФОН
+========================= */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    background-image:url("images/mir.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    transform:scale(1.05);
+
+}
+
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(100,45,170,.18),
+            rgba(5,2,25,.78)
+        );
+
+}
+
+
+/* =========================
+   ВЕРХНЯЯ ПАНЕЛЬ
+========================= */
+
+.top {
+
+    position: relative;
+
+    width: calc(100% - 190px);
+
+    height: 90px;
+
+    margin-left: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.logo{
+
+    font-size:32px;
+
+    letter-spacing:5px;
+
+    color:#eadcff;
+
+    text-shadow:
+
+        0 0 15px #d8b4fe,
+
+        0 0 35px #7b2cbf;
+
+}
+
+
+.back{
+
+    position:absolute;
+
+    left:30px;
+
+    top:38px;
+
+    color:#e4d0ff;
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    opacity:.8;
+
+    transition:.3s;
+
+}
+
+
+.back:hover{
+
+    opacity:1;
+
+    text-shadow:
+
+        0 0 10px #c77dff,
+
+        0 0 20px #7b2cbf;
+
+}
+
+
+/* =========================
+   КОЛОКОЛЬЧИК
+========================= */
+
+.notification{
+
+    position:absolute;
+
+    right:30px;
+
+    top:28px;
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    border:1px solid
+        rgba(210,170,255,.35);
+
+    background:
+        rgba(35,15,65,.35);
+
+    color:#eadcff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.notification:hover{
+
+    background:
+        rgba(110,55,180,.35);
+
+    box-shadow:
+
+        0 0 15px
+        rgba(200,150,255,.45),
+
+        inset 0 0 15px
+        rgba(200,150,255,.15);
+
+}
+
+
+.notification-dot{
+
+    position:absolute;
+
+    top:8px;
+
+    right:8px;
+
+    width:7px;
+
+    height:7px;
+
+    border-radius:50%;
+
+    background:#c77dff;
+
+    box-shadow:
+
+        0 0 8px #c77dff;
+
+}
+
+
+/* =========================
+   ОСНОВНАЯ ОБЛАСТЬ
+========================= */
+
+main {
+
+    width: calc(100% - 190px);
+
+    min-height: calc(100vh - 90px);
+
+    margin-left: 190px;
+
+    padding: 20px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+/* =========================
+   ЗАГОЛОВОК
+========================= */
+
+h1{
+
+    text-align:center;
+
+    font-size:48px;
+
+    font-weight:500;
+
+    letter-spacing:4px;
+
+    color:#eadcff;
+
+    text-shadow:
+
+        0 0 15px #d8b4fe,
+
+        0 0 40px #7b2cbf;
+
+}
+
+
+.title-line{
+
+    width:350px;
+
+    max-width:75%;
+
+    height:1px;
+
+    margin:12px auto 17px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            #c77dff,
+            transparent
+        );
+
+}
+
+
+.subtitle{
+
+    text-align:center;
+
+    color:
+        rgba(235,220,255,.65);
+
+    font-size:14px;
+
+    line-height:1.6;
+
+}
+
+
+/* =========================
+   ПУСТОЙ ЭКРАН
+========================= */
+
+.empty-state{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:700px;
+
+    min-height:410px;
+
+    margin:55px auto 0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    border:1px solid
+        rgba(190,140,255,.18);
+
+    border-radius:18px;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(120,55,190,.12),
+            rgba(10,5,35,.22)
+        );
+
+    box-shadow:
+
+        inset 0 0 60px
+        rgba(100,40,180,.08),
+
+        0 0 30px
+        rgba(80,30,140,.12);
+
+    backdrop-filter:blur(6px);
+
+}
+
+
+/* =========================
+   МАГИЧЕСКИЙ СИМВОЛ
+========================= */
+
+.magic-symbol{
+
+    width:85px;
+
+    height:85px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    border:1px solid
+        rgba(200,150,255,.3);
+
+    color:#d8b4fe;
+
+    font-size:42px;
+
+    text-shadow:
+
+        0 0 10px #d8b4fe,
+
+        0 0 25px #9d4edd;
+
+    box-shadow:
+
+        inset 0 0 25px
+        rgba(150,70,255,.12),
+
+        0 0 25px
+        rgba(150,70,255,.2);
+
+}
+
+
+/* =========================
+   ТЕКСТ
+========================= */
+
+.empty-state h2{
+
+    margin-bottom:14px;
+
+    font-size:27px;
+
+    font-weight:500;
+
+    color:#eadcff;
+
+}
+
+
+.empty-state p{
+
+    margin-bottom:30px;
+
+    color:
+        rgba(235,220,255,.58);
+
+    font-family:serif;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+}
+
+
+/* =========================
+   КНОПКА
+========================= */
+
+.create-story{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:13px 25px;
+
+    border-radius:30px;
+
+    border:1px solid
+        rgba(210,170,255,.4);
+
+    background:
+
+        rgba(110,50,180,.18);
+
+    color:#eadcff;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    box-shadow:
+
+        inset 0 0 15px
+        rgba(180,100,255,.08);
+
+    transition:.35s;
+
+}
+
+
+.create-story:hover{
+
+    background:
+        rgba(130,65,200,.4);
+
+    border-color:
+        rgba(225,190,255,.65);
+
+    box-shadow:
+
+        0 0 20px
+        rgba(190,120,255,.35),
+
+        0 0 45px
+        rgba(120,60,190,.2);
+
+    transform:translateY(-2px);
+
+}
+
+
+.button-star{
+
+    color:#d8b4fe;
+
+    text-shadow:
+        0 0 10px #c77dff;
+
+}
+
+.sidebar {
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 190px;
+
+    padding: 110px 12px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(7, 3, 25, .92),
+            rgba(12, 5, 35, .82)
+        );
+
+    border-right:
+        1px solid
+        rgba(190, 140, 255, .18);
+
+    box-shadow:
+        5px 0 30px
+        rgba(70, 25, 120, .2);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 100;
+}
+
+
+.side-link {
+
+    min-height: 62px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px;
+
+    color:
+        rgba(235, 220, 255, .65);
+
+    text-decoration: none;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 12px;
+
+    line-height: 1.35;
+
+    border: 1px solid transparent;
+
+    border-radius: 7px;
+
+    transition: .3s ease;
+}
+
+
+.side-icon {
+
+    width: 28px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #cda7ff;
+
+    font-size: 21px;
+
+    text-shadow:
+        0 0 10px
+        rgba(190, 120, 255, .7);
+}
+
+
+.side-link:hover {
+
+    color: white;
+
+    background:
+        rgba(120, 55, 190, .12);
+
+    border-color:
+        rgba(190, 140, 255, .18);
+}
+
+
+.side-link.active {
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(130, 60, 210, .28),
+            rgba(80, 35, 140, .08)
+        );
+
+    border-color:
+        rgba(190, 120, 255, .32);
+
+    box-shadow:
+        inset 3px 0 0 #b56cff,
+
+        0 0 20px
+        rgba(130, 60, 210, .12);
+}
+
+
+.side-link.active .side-icon {
+
+    color: #e5c8ff;
+
+    text-shadow:
+
+        0 0 8px #c77dff,
+
+        0 0 18px #9d4edd;
+}

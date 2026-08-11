@@ -1,0 +1,1011 @@
+*{
+
+    margin:0;
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+body{
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:#050313;
+
+    color:white;
+
+    font-family:'Cinzel', serif;
+
+}
+
+
+/* =========================
+   ФОН
+========================= */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-3;
+
+    background-image:url("images/mir.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    transform:scale(1.05);
+
+}
+
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(75,35,120,.15),
+            rgba(3,3,25,.75)
+        );
+
+}
+
+
+/* =========================
+   ВЕРХ
+========================= */
+
+.top {
+
+    position: relative;
+
+    width: calc(100% - 190px);
+
+    height: 90px;
+
+    margin-left: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.logo{
+
+    font-size:34px;
+
+    letter-spacing:4px;
+
+    color:#f2dcff;
+
+    text-shadow:
+
+        0 0 12px #d8b4fe,
+
+        0 0 30px #7b2cbf;
+
+}
+
+
+.back{
+
+    position:absolute;
+
+    left:28px;
+
+    top:40px;
+
+    color:#e5cfff;
+
+    text-decoration:none;
+
+    font-size:15px;
+
+    opacity:.8;
+
+    transition:.3s;
+
+}
+
+
+.back:hover{
+
+    opacity:1;
+
+    text-shadow:
+
+        0 0 10px #c77dff;
+
+}
+
+
+.menu-icon{
+
+    top:25px;
+
+    width:44px;
+
+    height:44px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(210,170,255,.4);
+
+    background:rgba(30,15,60,.35);
+
+    color:#e8d5ff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+
+/* =========================
+   ЗАГОЛОВОК
+========================= */
+
+main {
+
+    width: calc(100% - 190px);
+
+    min-height: calc(100vh - 90px);
+
+    margin-left: 190px;
+
+    padding: 20px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+h1{
+
+    text-align:center;
+
+    font-size:43px;
+
+    font-weight:500;
+
+    letter-spacing:2px;
+
+    color:#ead8ff;
+
+    text-shadow:
+
+        0 0 15px #c77dff,
+
+        0 0 35px rgba(123,44,191,.7);
+
+}
+
+
+.title-line{
+
+    width:390px;
+
+    max-width:80%;
+
+    height:1px;
+
+    margin:12px auto 18px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            #c77dff,
+            transparent
+        );
+
+}
+
+
+.description{
+
+    text-align:center;
+
+    color:rgba(235,220,255,.7);
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+
+/* =========================
+   ФИЛЬТРЫ
+========================= */
+
+.filters{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+    margin:30px 0 28px;
+
+}
+
+
+.filter{
+
+    padding:11px 24px;
+
+    border:1px solid transparent;
+
+    border-radius:7px;
+
+    background:transparent;
+
+    color:rgba(235,220,255,.65);
+
+    font-family:'Cinzel', serif;
+
+    font-size:14px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.filter:hover{
+
+    color:white;
+
+}
+
+
+.filter.active{
+
+    color:white;
+
+    border-color:rgba(180,110,255,.45);
+
+    background:rgba(100,45,160,.18);
+
+    box-shadow:
+
+        0 0 18px rgba(150,80,255,.2);
+
+}
+
+
+/* =========================
+   КАРТОЧКИ
+========================= */
+
+.universes{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap:14px;
+
+}
+
+
+.universe-card{
+
+    min-width:0;
+
+    overflow:hidden;
+
+    border-radius:7px;
+
+    border:1px solid
+        rgba(190,140,255,.22);
+
+    background:
+        rgba(8,5,30,.72);
+
+    box-shadow:
+
+        0 0 20px
+        rgba(80,30,140,.18);
+
+    transition:
+    opacity .35s ease,
+    transform .35s ease,
+    filter .35s ease;
+}
+
+.universe-card.hide{
+
+    opacity:0;
+
+    transform:scale(.95);
+
+    filter:blur(4px);
+
+    pointer-events:none;
+
+}
+
+.universe-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:
+        rgba(210,160,255,.5);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(150,80,255,.35);
+
+}
+
+
+/* =========================
+   КАРТИНКА КАРТОЧКИ
+========================= */
+
+.card-image{
+
+    position:relative;
+
+    height:200px;
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+/*
+   Пока используем один фон.
+   Потом сюда поставим отдельные
+   картинки каждой вселенной.
+*/
+
+.elisar{
+
+    background-image:
+        url("images/elisar.jpg");
+
+}
+
+
+.deep{
+
+    background-image:
+        url("images/deep.jpg");
+
+}
+
+
+.noktaria{
+
+    background-image:
+        url("images/noktaria.jpg");
+
+}
+
+
+.eterin{
+
+    background-image:
+        url("images/eterin.jpg");
+
+}
+
+
+/* =========================
+   СТАТУС
+========================= */
+
+.status{
+
+    position:absolute;
+
+    top:13px;
+
+    left:13px;
+
+    padding:6px 10px;
+
+    border-radius:5px;
+
+    background:
+        rgba(10,8,30,.7);
+
+    backdrop-filter:blur(5px);
+
+    font-family:serif;
+
+    font-size:12px;
+
+}
+
+
+.open{
+
+    color:#c8f8d2;
+
+}
+
+
+.developing{
+
+    color:#ffe18b;
+
+}
+
+
+.hidden{
+
+    color:#d5c9dc;
+
+}
+
+
+/* =========================
+   СОДЕРЖИМОЕ
+========================= */
+
+.card-content{
+
+    padding:18px 16px 20px;
+
+    text-align:center;
+
+}
+
+
+.card-content h2{
+
+    margin-bottom:8px;
+
+    font-size:24px;
+
+    font-weight:400;
+
+    color:#eadcff;
+
+}
+
+
+.card-content p{
+
+    min-height:58px;
+
+    color:rgba(235,220,255,.68);
+
+    font-family:serif;
+
+    font-size:14px;
+
+    line-height:1.45;
+
+}
+
+
+.explore{
+
+    display:inline-block;
+
+    margin-top:16px;
+
+    color:#d7aaff;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+.explore:hover{
+
+    color:white;
+
+    text-shadow:
+        0 0 12px #c77dff;
+
+}
+
+
+.locked{
+
+    display:inline-block;
+
+    margin-top:16px;
+
+    color:rgba(220,200,230,.45);
+
+    font-size:14px;
+
+}
+
+
+/* =========================
+   НИЖНИЙ БЛОК
+========================= */
+
+.info-panel{
+
+    display:grid;
+
+    grid-template-columns:1.5fr 1fr;
+
+    margin-top:42px;
+
+    border:1px solid
+        rgba(190,140,255,.22);
+
+    border-radius:7px;
+
+    background:
+        rgba(10,7,35,.5);
+
+    backdrop-filter:blur(8px);
+
+}
+
+
+.info-item{
+
+    display:flex;
+
+    gap:22px;
+
+    padding:24px 30px;
+
+}
+
+
+.info-item + .info-item{
+
+    border-left:1px solid
+        rgba(190,140,255,.18);
+
+}
+
+
+.info-icon{
+
+    flex-shrink:0;
+
+    width:70px;
+
+    height:70px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    border:1px solid
+        rgba(190,140,255,.35);
+
+    color:#d8b4fe;
+
+    font-size:34px;
+
+    box-shadow:
+
+        inset 0 0 20px
+        rgba(140,70,255,.15),
+
+        0 0 15px
+        rgba(140,70,255,.2);
+
+}
+
+
+.info-item h3{
+
+    margin-bottom:8px;
+
+    font-size:17px;
+
+    font-weight:500;
+
+}
+
+
+.info-item p{
+
+    margin-bottom:6px;
+
+    color:rgba(235,220,255,.6);
+
+    font-family:serif;
+
+    font-size:13px;
+
+    line-height:1.45;
+
+}
+
+
+.info-item a{
+
+    display:inline-block;
+
+    margin-top:8px;
+
+    color:#d6a9ff;
+
+    text-decoration:none;
+
+    font-size:13px;
+
+}
+
+
+/* =========================
+   АДАПТАЦИЯ
+========================= */
+
+@media(max-width:900px){
+
+    .universes{
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    .filters{
+
+        gap:5px;
+
+        flex-wrap:wrap;
+
+    }
+
+    .universes{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .info-panel{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .info-item + .info-item{
+
+        border-left:none;
+
+        border-top:1px solid
+            rgba(190,140,255,.18);
+
+    }
+
+}
+
+.elisar{
+    background-image:url("images/elisar.jpg");
+}
+
+.deep{
+    background-image:url("images/deep.jpg");
+}
+
+.noktaria{
+    background-image:url("images/noktaria.jpg");
+}
+.eterin{
+    background-image:url("images/eterin.jpg");
+}
+
+.universe-card:hover .card-image{
+
+    filter:brightness(1.15);
+}
+
+.card-image{
+
+    position:relative;
+
+    height:200px;
+
+    background-size:cover;
+
+    background-position:center;
+
+    transition:.4s ease;
+}
+
+.universe-card:hover .card-image{
+
+    filter:brightness(1.15);
+
+}
+
+.sidebar {
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 190px;
+
+    padding: 110px 12px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(7, 3, 25, .92),
+            rgba(12, 5, 35, .82)
+        );
+
+    border-right:
+        1px solid
+        rgba(190, 140, 255, .18);
+
+    box-shadow:
+        5px 0 30px
+        rgba(70, 25, 120, .2);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 100;
+}
+
+
+.side-link {
+
+    min-height: 62px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px;
+
+    color:
+        rgba(235, 220, 255, .65);
+
+    text-decoration: none;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 12px;
+
+    line-height: 1.35;
+
+    border: 1px solid transparent;
+
+    border-radius: 7px;
+
+    transition: .3s ease;
+}
+
+
+.side-icon {
+
+    width: 28px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #cda7ff;
+
+    font-size: 21px;
+
+    text-shadow:
+        0 0 10px
+        rgba(190, 120, 255, .7);
+}
+
+
+.side-link:hover {
+
+    color: white;
+
+    background:
+        rgba(120, 55, 190, .12);
+
+    border-color:
+        rgba(190, 140, 255, .18);
+}
+
+
+.side-link.active {
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(130, 60, 210, .28),
+            rgba(80, 35, 140, .08)
+        );
+
+    border-color:
+        rgba(190, 120, 255, .32);
+
+    box-shadow:
+        inset 3px 0 0 #b56cff,
+
+        0 0 20px
+        rgba(130, 60, 210, .12);
+}
+
+
+.side-link.active .side-icon {
+
+    color: #e5c8ff;
+
+    text-shadow:
+
+        0 0 8px #c77dff,
+
+        0 0 18px #9d4edd;
+}
+
+.global-profile {
+
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(200,150,255,.28);
+
+    background:
+        rgba(20,8,40,.48);
+
+    color: #e5d0ff;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 0 12px
+        rgba(130,60,200,.08);
+
+    transition: .3s ease;
+}
+
+
+.global-profile:hover {
+
+    border-color:
+        rgba(220,180,255,.65);
+
+    box-shadow:
+        0 0 12px
+        rgba(200,150,255,.25),
+
+        0 0 25px
+        rgba(130,60,200,.18);
+
+}
+
+
+.global-profile img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: none;
+
+}
+
+
+#globalProfilePlaceholder {
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+
+    color:
+        rgba(225,205,255,.72);
+
+}
+
+.top-actions {
+
+    position: absolute;
+
+    right: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.top-right {
+    position: absolute;
+
+    right: 28px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}

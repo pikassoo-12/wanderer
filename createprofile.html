@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Создать страницу — Wanderer</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="createprofile.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         БОКОВОЕ МЕНЮ
+    ========================== -->
+
+    <aside class="sidebar">
+
+        <a href="universes.html" class="side-link">
+            <span class="side-icon">✦</span>
+            <span>Посмотреть<br>Вселенные</span>
+        </a>
+
+        <a href="roleplay.html" class="side-link">
+            <span class="side-icon">◇</span>
+            <span>RPG игры</span>
+        </a>
+
+        <a href="popular.html" class="side-link">
+            <span class="side-icon">♧</span>
+            <span>Популярные<br>Путники</span>
+        </a>
+
+        <a href="myworld.html" class="side-link active">
+            <span class="side-icon">♢</span>
+            <span>Мой Мир</span>
+        </a>
+
+        <a href="news.html" class="side-link">
+            <span class="side-icon">▣</span>
+            <span>Новости<br>Элисара</span>
+        </a>
+
+        <a href="settings.html" class="side-link">
+            <span class="side-icon">⚙</span>
+            <span>Настройки</span>
+        </a>
+
+    </aside>
+
+
+    <!-- =========================
+         ВЕРХНЯЯ ПАНЕЛЬ
+    ========================== -->
+
+    <header class="top">
+
+        <a href="myworld.html" class="back">
+            ← Назад
+        </a>
+
+        <div class="logo">
+            WANDERER
+        </div>
+
+        <div class="top-actions">
+
+            <button class="top-button">
+                ♧
+            </button>
+
+            <button class="top-button">
+                ✉
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         ОСНОВНАЯ ОБЛАСТЬ
+    ========================== -->
+
+    <main>
+
+        <div class="page-heading">
+
+            <div class="heading-icon">
+                ✦
+            </div>
+
+            <div>
+
+                <h1>
+                    Создай свою страницу
+                </h1>
+
+                <p>
+                    Здесь начинается твоя история.
+                    Создай образ Путника и открой мир для других.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="creator-layout">
+
+
+            <!-- =========================
+                 ЛЕВАЯ ЧАСТЬ
+            ========================== -->
+
+            <section class="creator-panel">
+
+
+                <!-- ШАГИ -->
+
+                <div class="steps">
+
+                    <button class="step active"
+                            data-step="1">
+
+                        <span class="step-number">
+                            1
+                        </span>
+
+                        <span>
+                            Основное
+                        </span>
+
+                    </button>
+
+
+                    <button class="step"
+                            data-step="2">
+
+                        <span class="step-number">
+                            2
+                        </span>
+
+                        <span>
+                            Оформление
+                        </span>
+
+                    </button>
+
+
+                    <button class="step"
+                            data-step="3">
+
+                        <span class="step-number">
+                            3
+                        </span>
+
+                        <span>
+                            Описание
+                        </span>
+
+                    </button>
+
+
+                    <button class="step"
+                            data-step="4">
+
+                        <span class="step-number">
+                            4
+                        </span>
+
+                        <span>
+                            Завершение
+                        </span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- =========================
+                     ШАГ 1
+                ========================== -->
+
+                <div class="step-content active"
+                     data-content="1">
+
+                    <h2>
+                        Основная информация
+                    </h2>
+
+
+                    <div class="form-group">
+
+                        <label for="travelerName">
+                            Имя Путника
+                        </label>
+
+                        <input
+                            id="travelerName"
+                            type="text"
+                            maxlength="30"
+                            placeholder="Придумай своё имя">
+
+                    </div>
+
+
+                    <div class="form-row">
+
+
+                        <div class="form-group">
+
+                            <label for="travelerStatus">
+                                Статус
+                            </label>
+
+                            <select id="travelerStatus">
+
+                                <option value="Новичок">
+                                    Новичок
+                                </option>
+
+                                <option value="Путник">
+                                    Путник
+                                </option>
+
+                                <option value="Исследователь">
+                                    Исследователь
+                                </option>
+
+                                <option value="Летописец">
+                                    Летописец
+                                </option>
+
+                                <option value="Создатель миров">
+                                    Создатель миров
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="travelerWorld">
+                                Твой мир
+                            </label>
+
+                            <select id="travelerWorld">
+
+                                <option value="">
+                                    Не выбран
+                                </option>
+
+                                <option value="Элисар">
+                                    Элисар
+                                </option>
+
+                                <option value="Глубинные Земли">
+                                    Глубинные Земли
+                                </option>
+
+                                <option value="Ноктария">
+                                    Ноктария
+                                </option>
+
+                                <option value="Этерин">
+                                    Этерин
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- АВАТАР -->
+
+                    <div class="form-group">
+
+                        <label>
+                            Аватар
+                        </label>
+
+
+                        <label class="avatar-upload">
+
+                            <input
+                                id="avatarInput"
+                                type="file"
+                                accept="image/png, image/jpeg, image/webp">
+
+                            <span class="upload-plus">
+                                +
+                            </span>
+
+                            <span class="upload-title">
+                                Загрузить изображение
+                            </span>
+
+                            <span class="upload-info">
+                                PNG, JPG, WEBP
+                            </span>
+
+                        </label>
+<button
+    type="button"
+    id="removeAvatarButton"
+    class="remove-avatar-button">
+
+    ✧ Удалить фотографию
+
+</button>
+                    </div>
+
+
+                    <button class="next-button"
+                            data-next="2">
+
+                        Продолжить
+                        <span>→</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- =========================
+                     ШАГ 2
+                ========================== -->
+
+                <div class="step-content"
+                     data-content="2">
+
+                    <h2>
+                        Оформление страницы
+                    </h2>
+
+
+                    <div class="form-group">
+
+                        <label for="profileTheme">
+                            Стиль страницы
+                        </label>
+
+                        <select id="profileTheme">
+
+                            <option value="violet">
+                                Тёмный фиолетовый
+                            </option>
+
+                            <option value="night">
+                                Ночная бездна
+                            </option>
+
+                            <option value="starlight">
+                                Звёздный свет
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Рамка аватара
+                        </label>
+
+                        <div class="frame-options">
+
+                            <button
+                                class="frame-option active"
+                                data-frame="simple">
+
+                                Простая
+
+                            </button>
+
+                            <button
+                                class="frame-option"
+                                data-frame="glow">
+
+                                Сияние
+
+                            </button>
+
+                            <button
+                                class="frame-option"
+                                data-frame="runes">
+
+                                Руны
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="accent">
+                            Акцент страницы
+                        </label>
+
+                        <select id="accent">
+
+                            <option value="purple">
+                                Фиолетовый
+                            </option>
+
+                            <option value="blue">
+                                Холодный синий
+                            </option>
+
+                            <option value="pink">
+                                Розовое сияние
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="buttons-row">
+
+                        <button class="previous-button"
+                                data-prev="1">
+
+                            ← Назад
+
+                        </button>
+
+                        <button class="next-button"
+                                data-next="3">
+
+                            Продолжить
+                            <span>→</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================
+                     ШАГ 3
+                ========================== -->
+
+                <div class="step-content"
+                     data-content="3">
+
+                    <h2>
+                        Расскажи о себе
+                    </h2>
+
+
+                    <div class="form-group">
+
+                        <label for="aboutTraveler">
+                            О Путнике
+                        </label>
+
+                        <textarea
+                            id="aboutTraveler"
+                            maxlength="400"
+                            placeholder="Расскажи немного о себе, своих мирах и историях..."></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="travelerQuote">
+                            Твоя фраза
+                        </label>
+
+                        <input
+                            id="travelerQuote"
+                            type="text"
+                            maxlength="80"
+                            placeholder="Фраза, которая отражает твою историю">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="travelerInterests">
+                            Интересы
+                        </label>
+
+                        <input
+                            id="travelerInterests"
+                            type="text"
+                            maxlength="120"
+                            placeholder="Фэнтези, магия, RPG, создание миров...">
+
+                    </div>
+
+
+                    <div class="buttons-row">
+
+                        <button class="previous-button"
+                                data-prev="2">
+
+                            ← Назад
+
+                        </button>
+
+                        <button class="next-button"
+                                data-next="4">
+
+                            Продолжить
+                            <span>→</span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================
+                     ШАГ 4
+                ========================== -->
+
+                <div class="step-content"
+                     data-content="4">
+
+                    <h2>
+                        Завершение
+                    </h2>
+
+
+                    <div class="finish-message">
+
+                        <span class="finish-symbol">
+                            ✦
+                        </span>
+
+                        <h3>
+                            Всё готово
+                        </h3>
+
+                        <p>
+                            Проверь свою страницу справа.
+                            Ты сможешь изменить её позже
+                            в настройках профиля.
+                        </p>
+
+                    </div>
+
+
+                    <div class="buttons-row">
+
+                        <button class="previous-button"
+                                data-prev="3">
+
+                            ← Назад
+
+                        </button>
+
+                        <button
+                            id="createProfileButton"
+                            class="create-profile-button">
+
+                            Создать страницу
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- =========================
+                 ПРЕДПРОСМОТР
+            ========================== -->
+
+            <aside class="profile-preview">
+
+                <h2>
+                    Предпросмотр страницы
+                </h2>
+
+
+                <div class="preview-avatar">
+
+                    <div class="preview-avatar-ring">
+
+                        <img
+                            id="previewAvatar"
+                            src=""
+                            alt="">
+
+                        <span
+                            id="previewAvatarPlaceholder">
+
+                            ♙
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <h3 id="previewName">
+                    Имя Путника
+                </h3>
+
+
+                <span
+                    id="previewStatus"
+                    class="preview-status">
+
+                    Новичок
+
+                </span>
+
+
+                <p
+                    id="previewWorld"
+                    class="preview-world">
+
+                    Мир не выбран
+
+                </p>
+
+
+                <div class="preview-divider"></div>
+
+
+                <div class="preview-stats">
+
+                    <div>
+
+                        <span class="stat-icon">
+                            ☆
+                        </span>
+
+                        <strong>0</strong>
+
+                        <small>
+                            Достижения
+                        </small>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="stat-icon">
+                            ♧
+                        </span>
+
+                        <strong>0</strong>
+
+                        <small>
+                            Истории
+                        </small>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="stat-icon">
+                            ♙
+                        </span>
+
+                        <strong>0</strong>
+
+                        <small>
+                            Друзья
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview-divider"></div>
+
+
+                <p
+                    id="previewQuote"
+                    class="preview-quote">
+
+                    Каждый Путник начинает свой путь...
+
+                </p>
+
+
+                <p
+                    id="previewAbout"
+                    class="preview-about">
+
+                    Здесь появится описание Путника.
+
+                </p>
+
+            </aside>
+
+
+        </div>
+
+
+        <!-- =========================
+             НИЖНИЙ БЛОК
+        ========================== -->
+
+        <section class="creator-info">
+
+            <div class="creator-info-title">
+
+                ✦
+
+                <span>
+                    Твоя история — твои правила
+                </span>
+
+            </div>
+
+
+            <div class="info-feature">
+
+                <span>
+                    ◇
+                </span>
+
+                <div>
+
+                    <h3>
+                        Полная кастомизация
+                    </h3>
+
+                    <p>
+                        Оформи страницу так,
+                        как хочется тебе.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-feature">
+
+                <span>
+                    ♧
+                </span>
+
+                <div>
+
+                    <h3>
+                        Делись историями
+                    </h3>
+
+                    <p>
+                        Публикуй свои истории
+                        и достижения.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="info-feature">
+
+                <span>
+                    ♙
+                </span>
+
+                <div>
+
+                    <h3>
+                        Находи Путников
+                    </h3>
+
+                    <p>
+                        Знакомься с другими
+                        создателями миров.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="createprofile.js"></script>
+
+</body>
+
+</html>

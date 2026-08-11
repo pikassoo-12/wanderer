@@ -1,0 +1,489 @@
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    background: #050313;
+
+    color: white;
+
+    font-family: 'Cinzel', serif;
+
+}
+
+
+/* =========================
+   ФОН
+========================= */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -3;
+
+    background-image:
+        url("images/mir.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    transform: scale(1.05);
+
+}
+
+
+body::after {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -2;
+
+    background:
+        rgba(5, 2, 25, .65);
+
+}
+
+
+/* =========================
+   БОКОВОЕ МЕНЮ
+========================= */
+
+.sidebar {
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 190px;
+
+    padding: 110px 12px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(7, 3, 25, .92),
+            rgba(12, 5, 35, .82)
+        );
+
+    border-right:
+        1px solid
+        rgba(190, 140, 255, .18);
+
+    box-shadow:
+        5px 0 30px
+        rgba(70, 25, 120, .2);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 100;
+
+}
+
+
+.side-link {
+
+    min-height: 62px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px;
+
+    color:
+        rgba(235, 220, 255, .65);
+
+    text-decoration: none;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 12px;
+
+    line-height: 1.35;
+
+    border: 1px solid transparent;
+
+    border-radius: 7px;
+
+    transition: .3s ease;
+
+}
+
+
+.side-icon {
+
+    width: 28px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #cda7ff;
+
+    font-size: 21px;
+
+    text-shadow:
+        0 0 10px
+        rgba(190, 120, 255, .7);
+
+}
+
+
+.side-link:hover {
+
+    color: white;
+
+    background:
+        rgba(120, 55, 190, .12);
+
+    border-color:
+        rgba(190, 140, 255, .18);
+
+}
+
+
+.side-link.active {
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(130, 60, 210, .28),
+            rgba(80, 35, 140, .08)
+        );
+
+    border-color:
+        rgba(190, 120, 255, .32);
+
+    box-shadow:
+        inset 3px 0 0 #b56cff,
+
+        0 0 20px
+        rgba(130, 60, 210, .12);
+
+}
+
+
+.side-link.active .side-icon {
+
+    color: #e5c8ff;
+
+    text-shadow:
+
+        0 0 8px #c77dff,
+
+        0 0 18px #9d4edd;
+
+}
+
+
+/* =========================
+   ВЕРХНЯЯ ПАНЕЛЬ
+========================= */
+
+.top {
+
+    position: relative;
+
+    height: 90px;
+
+    margin-left: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.logo {
+
+    font-size: 32px;
+
+    letter-spacing: 5px;
+
+    color: #eadcff;
+
+    text-shadow:
+
+        0 0 15px #d8b4fe,
+
+        0 0 35px #7b2cbf;
+
+}
+
+
+.back {
+
+    position: absolute;
+
+    left: 25px;
+
+    color:
+        rgba(235, 220, 255, .75);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: .3s;
+
+}
+
+
+.back:hover {
+
+    color: white;
+
+    text-shadow:
+        0 0 12px #c77dff;
+
+}
+
+
+.notification {
+
+    position: absolute;
+
+    right: 30px;
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(200, 150, 255, .3);
+
+    background:
+        rgba(30, 10, 55, .4);
+
+    color: #e5d0ff;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================
+   ОСНОВНАЯ ЧАСТЬ
+========================= */
+
+main {
+
+    min-height:
+        calc(100vh - 90px);
+
+    margin-left: 190px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 20px 40px;
+
+}
+
+
+h1 {
+
+    font-size: 43px;
+
+    font-weight: 500;
+
+    letter-spacing: 3px;
+
+    color: #eadcff;
+
+    text-shadow:
+
+        0 0 15px #d8b4fe,
+
+        0 0 40px #7b2cbf;
+
+}
+
+
+.title-line {
+
+    width: 350px;
+
+    max-width: 80%;
+
+    height: 1px;
+
+    margin: 12px 0 20px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            #c77dff,
+            transparent
+        );
+
+}
+
+
+/* =========================
+   ПУСТАЯ СТРАНИЦА
+========================= */
+
+.empty-state {
+
+    width: 700px;
+
+    max-width: 90%;
+
+    margin-top: 35px;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    border:
+        1px solid
+        rgba(190, 140, 255, .18);
+
+    border-radius: 18px;
+
+    background:
+        rgba(10, 5, 35, .25);
+
+    backdrop-filter: blur(5px);
+
+    box-shadow:
+
+        inset 0 0 50px
+        rgba(120, 55, 190, .08),
+
+        0 0 35px
+        rgba(80, 30, 140, .15);
+
+}
+
+
+.magic-symbol {
+
+    font-size: 65px;
+
+    margin-bottom: 15px;
+
+    color: #d8b4fe;
+
+    text-shadow:
+
+        0 0 10px #c77dff,
+
+        0 0 30px #9d4edd;
+
+}
+
+
+.empty-state h2 {
+
+    margin-bottom: 15px;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+}
+
+
+.empty-state p {
+
+    color:
+        rgba(235, 220, 255, .6);
+
+    font-family: serif;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+.first-button {
+
+    margin-top: 25px;
+
+    padding: 11px 45px;
+
+    border:
+        1px solid
+        rgba(200, 150, 255, .4);
+
+    border-radius: 25px;
+
+    background:
+        rgba(110, 50, 180, .2);
+
+    color: #eadcff;
+
+    font-family: 'Cinzel', serif;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.first-button:hover {
+
+    background:
+        rgba(130, 65, 200, .4);
+
+    box-shadow:
+
+        0 0 20px
+        rgba(190, 120, 255, .35);
+
+}

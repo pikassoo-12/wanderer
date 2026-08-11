@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Настройки — Wanderer</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="settings.css">
+
+</head>
+
+<body>
+
+    <!-- БОКОВОЕ МЕНЮ -->
+
+    <aside class="sidebar">
+
+        <a href="universes.html" class="side-link">
+            <span class="side-icon">✦</span>
+            <span>Посмотреть<br>Вселенные</span>
+        </a>
+
+        <a href="roleplay.html" class="side-link">
+            <span class="side-icon">◇</span>
+            <span>RPG игры</span>
+        </a>
+
+        <a href="popular.html" class="side-link">
+            <span class="side-icon">♧</span>
+            <span>Популярные<br>Путники</span>
+        </a>
+
+        <a href="myworld.html" class="side-link">
+            <span class="side-icon">♢</span>
+            <span>Мой Мир</span>
+        </a>
+
+        <a href="news.html" class="side-link">
+            <span class="side-icon">▣</span>
+            <span>Новости<br>Элисара</span>
+        </a>
+
+        <a href="settings.html" class="side-link active">
+            <span class="side-icon">⚙</span>
+            <span>Настройки</span>
+        </a>
+
+    </aside>
+
+
+    <!-- ВЕРХ -->
+
+    <header class="top">
+
+        <a href="menu.html" class="back">
+            ← Назад
+        </a>
+
+        <div class="logo">
+            WANDERER
+        </div>
+
+    
+
+        <div class="top-actions">
+
+            <button class="top-button">♧</button>
+            <button class="top-button">✉</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ОСНОВНОЕ -->
+
+    <main>
+
+        <div class="page-heading">
+
+            <h1>Настройки</h1>
+
+            <p>
+                Управляй своими настройками в Wanderer.
+            </p>
+
+        </div>
+
+
+        <div class="settings-grid">
+
+
+            <!-- ПРОФИЛЬ -->
+
+            <section class="settings-card">
+
+                <h2>♙ Профиль</h2>
+
+                <div class="empty-profile">
+
+                    <div class="profile-symbol">
+                        ♙
+                    </div>
+
+                    <h3>
+                        Профиль ещё не создан
+                    </h3>
+
+                    <p>
+                        Когда мы добавим систему профилей,
+                        здесь появятся твои данные.
+                    </p>
+
+                    <button class="disabled-button" disabled>
+                        Создание профиля скоро
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- ВНЕШНИЙ ВИД -->
+
+            <section class="settings-card">
+
+                <h2>✧ Внешний вид</h2>
+
+                <div class="setting-row">
+
+                    <span>Тема сайта</span>
+
+                    <select>
+                        <option>Тёмная фиолетовая</option>
+                    </select>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Фоновая иллюстрация</span>
+
+                    <select>
+                        <option>По умолчанию</option>
+                    </select>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Анимации</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Эффекты частиц</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Язык сайта</span>
+
+                    <select>
+                        <option>Русский</option>
+                        <option>English</option>
+                    </select>
+
+                </div>
+
+                <button class="save-button">
+                    Сохранить изменения
+                </button>
+
+            </section>
+
+
+            <!-- УВЕДОМЛЕНИЯ -->
+
+            <section class="settings-card">
+
+                <h2>♧ Уведомления</h2>
+
+                <div class="setting-row">
+
+                    <span>Уведомления на сайте</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Email уведомления</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Новости и обновления</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Сообщения от других Путников</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <button class="save-button">
+                    Сохранить изменения
+                </button>
+
+            </section>
+
+
+            <!-- БЕЗОПАСНОСТЬ -->
+
+            <section class="settings-card">
+
+                <h2>♢ Безопасность</h2>
+
+                <div class="setting-row">
+
+                    <span>Сменить пароль</span>
+
+                    <button class="small-button" disabled>
+                        Недоступно
+                    </button>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Двухфакторная аутентификация</span>
+
+                    <label class="switch">
+
+                        <input type="checkbox" disabled>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Активные сессии</span>
+
+                    <button class="small-button" disabled>
+                        Показать
+                    </button>
+
+                </div>
+
+                <div class="setting-row">
+
+                    <span>Выйти со всех устройств</span>
+
+                    <button class="small-button danger" disabled>
+                        Выйти
+                    </button>
+
+                </div>
+
+                <button class="save-button" disabled>
+                    Сохранить изменения
+                </button>
+
+            </section>
+
+        </div>
+
+
+        <!-- О САЙТЕ -->
+
+        <section class="about-card">
+
+            <h2>ⓘ О сайте</h2>
+
+            <p>
+                Wanderer — твой проводник в бесконечные миры и истории.
+            </p>
+
+            <p>
+                Версия сайта: 1.0.0
+            </p>
+
+            <div class="about-links">
+
+                <a href="#">Правила</a>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Лицензия</a>
+
+            </div>
+
+        </section>
+
+    </main>
+<script src="settings.js"></script>
+</body>
+
+</html>
